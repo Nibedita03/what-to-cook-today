@@ -1,0 +1,6 @@
+id,title,ingredients,cook_minutes,state,ingredients_list,cook_time,tags_list,main_ingredient
+1,Sarson Da Saag,"mustard leaves, spinach, bathua, ginger, garlic, green chili, makki atta, ghee, spices",50,Punjab,"['mustard leaves', 'spinach', 'bathua', 'ginger', 'garlic', 'green chili', 'makki atta', 'ghee', 'spices']",50,['punjab'],mustard leaves
+2,Makki Di Roti,"makki flour, salt, water, ghee",20,Punjab,"['makki flour', 'salt', 'water', 'ghee']",20,['punjab'],makki flour
+3,Dal Makhani,"urad dal, rajma, cream, butter, tomato, garlic, ginger, spices",60,Punjab,"['urad dal', 'rajma', 'cream', 'butter', 'tomato', 'garlic', 'ginger', 'spices']",60,['punjab'],urad dal
+4,Rogan Josh,"mutton, yogurt, spices, ghee",50,Jammu & Kashmir,"['mutton', 'yogurt', 'spices', 'ghee']",50,['jammu & kashmir'],mutton
+5,Yakhni Pulao,"rice, mutton, yogurt, cardamom, cloves",45,Jammu & Kashmir,"['rice', 'mutton', 'yogurt', 'cardamom', 'cloves']",45,['jammu & kashmir'],rice
